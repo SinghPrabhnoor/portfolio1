@@ -76,7 +76,6 @@ export const resumeData = {
       title: "BewKoof E-Commerce Website",
       category: "Frontend",
       tech: ["HTML", "CSS", "JavaScript"],
-      image: "/src/assets/bewkoof_preview.png",
       features: [
         "Responsive e-commerce platform",
         "Dynamic search functionality",
@@ -91,7 +90,6 @@ export const resumeData = {
       title: "Admin Product Dashboard",
       category: "Full Stack",
       tech: ["React", "Node.js", "Express", "Tailwind CSS"],
-      image: "/src/assets/admin_dashboard_preview.png",
       features: [
         "Secure admin panel",
         "MVC architecture",
@@ -106,7 +104,6 @@ export const resumeData = {
       title: "Vellum Dynamic Form Builder",
       category: "Full Stack",
       tech: ["React", "Node.js", "PostgreSQL", "Prisma", "Tailwind CSS"],
-      image: "/src/assets/vellum_preview.png",
       features: [
         "Real-time dynamic forms",
         "Live response analytics",
@@ -121,7 +118,6 @@ export const resumeData = {
       title: "Linux System Maintenance Toolkit",
       category: "DevOps",
       tech: ["Bash Scripting", "Linux"],
-      image: "/src/assets/linux_toolkit_preview.png",
       features: [
         "Automated maintenance tasks",
         "Disk monitoring",

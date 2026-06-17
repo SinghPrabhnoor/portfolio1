@@ -100,18 +100,6 @@ export default function ProjectsPage({ resumeData }) {
                   </ul>
 
                 </div>
-
-                {/* Project Visual Mockup (Right side on desktop, hidden on very narrow screens) */}
-                {project.image && (
-                  <div className="w-24 h-16 hidden sm:block relative rounded-lg overflow-hidden border border-[var(--border-color)] flex-shrink-0 group/img shadow-sm">
-                    <img 
-                      src={project.image} 
-                      alt={project.title} 
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover/img:scale-115"
-                    />
-                    <div className="absolute inset-0 bg-[var(--color-accent)]/10 opacity-0 group-hover/img:opacity-100 transition-opacity pointer-events-none"></div>
-                  </div>
-                )}
               </div>
             </div>
           ))}
